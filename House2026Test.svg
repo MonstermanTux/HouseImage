@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1024 768"
+   version="1.1"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   fill-rule="evenodd"
+   xml:space="preserve"
+   id="svg125"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+<defs
+   id="defs3">
+<clipPath
+   id="clipId0">
+<path
+   d="M0,768 1024,768 1024,0 0,0 z"
+   id="path1" />
+</clipPath>
+<clipPath
+   id="clipId1">
+<path
+   d="M164,581 752,581 752,168 164,168 z"
+   id="path2" />
+</clipPath>
+<clipPath
+   id="clipId2">
+<path
+   d="M0,768 1024,768 1024,0 0,0 z"
+   id="path3" />
+</clipPath>
+</defs>
+<g
+   clip-path="url(#clipId0)"
+   fill="none"
+   stroke="rgb(0,0,0)"
+   stroke-width="0.1"
+   id="g3" />
+<g
+   clip-path="url(#clipId1)"
+   fill="none"
+   stroke="rgb(0,0,0)"
+   stroke-width="0.1"
+   id="g4" />
+<g
+   clip-path="url(#clipId1)"
+   fill="none"
+   stroke="#000000"
+   stroke-width="0.35"
+   id="g62"
+   transform="matrix(1.5796847,0,0,1.6711342,-200.45637,-217.34464)">
+<polyline
+   points="579.645,378.314 579.645,437.476 "
+   id="polyline4" />
+<polyline
+   points="579.645,439.216 579.645,501.858 "
+   id="polyline5" />
+<polyline
+   points="629.361,437.476 579.645,437.476 "
+   id="polyline6" />
+<polyline
+   points="629.361,439.216 579.645,439.216 "
+   id="polyline7" />
+<polyline
+   points="629.361,439.216 629.361,501.858 "
+   id="polyline8" />
+<polyline
+   points="631.101,439.216 631.101,501.858 "
+   id="polyline9" />
+<polyline
+   points="629.361,501.858 579.645,501.858 "
+   id="polyline10" />
+<polyline
+   points="653.474,361.162 653.474,437.476 "
+   id="polyline11" />
+<polyline
+   points="579.645,331.829 602.017,331.829 "
+   id="polyline12" />
+<polyline
+   points="579.645,378.314 603.758,378.314 "
+   id="polyline13" />
+<polyline
+   points="579.645,376.574 602.017,376.574 "
+   id="polyline14" />
+<polyline
+   points="603.758,330.089 603.758,378.314 "
+   id="polyline15" />
+<polyline
+   points="602.017,331.829 602.017,376.574 "
+   id="polyline16" />
+<polyline
+   points="653.474,361.162 631.101,361.162 "
+   id="polyline17" />
+<polyline
+   points="653.474,437.476 631.101,437.476 "
+   id="polyline18" />
+<polyline
+   points="655.214,439.216 631.101,439.216 "
+   id="polyline19" />
+<polyline
+   points="631.101,361.162 631.101,437.476 "
+   id="polyline20" />
+<polyline
+   points="629.361,359.422 629.361,437.476 "
+   id="polyline21" />
+<polyline
+   points="741.968,202.319 741.968,504.841 "
+   id="polyline22" />
+<polyline
+   points="364.127,331.829 577.905,331.829 "
+   id="polyline23" />
+<polyline
+   points="577.905,331.829 577.905,503.598 "
+   id="polyline24" />
+<polyline
+   points="740.725,503.598 577.905,503.598 "
+   id="polyline25" />
+<polyline
+   points="740.725,203.562 740.725,503.598 "
+   id="polyline26" />
+<polyline
+   points="740.725,203.562 167.251,203.562 "
+   id="polyline27" />
+<polyline
+   points="167.251,503.598 167.251,203.562 "
+   id="polyline28" />
+<polyline
+   points="365.867,503.598 167.251,503.598 "
+   id="polyline29" />
+<polyline
+   points="365.867,503.598 365.867,493.157 "
+   id="polyline30" />
+<polyline
+   points="365.867,465.068 365.867,330.089 "
+   id="polyline31" />
+<polyline
+   points="365.357,331.32 391.719,304.958 "
+   id="polyline32" />
+<polyline
+   points="364.127,330.089 389.979,304.237 "
+   id="polyline33" />
+<polyline
+   points="300.49,331.829 300.49,406.403 "
+   id="polyline34" />
+<polyline
+   points="300.49,408.143 300.49,453.882 "
+   id="polyline35" />
+<polyline
+   points="364.127,408.143 349.212,408.143 "
+   id="polyline36" />
+<polyline
+   points="327.834,408.143 300.49,408.143 "
+   id="polyline37" />
+<polyline
+   points="364.127,406.403 349.212,406.403 "
+   id="polyline38" />
+<polyline
+   points="327.834,406.403 300.49,406.403 "
+   id="polyline39" />
+<polyline
+   points="364.127,331.829 300.49,331.829 "
+   id="polyline40" />
+<polyline
+   points="364.127,330.089 300.49,330.089 "
+   id="polyline41" />
+<polyline
+   points="298.75,501.858 168.992,501.858 "
+   id="polyline42" />
+<polyline
+   points="298.75,205.302 298.75,501.858 "
+   id="polyline43" />
+<polyline
+   points="300.49,205.302 300.49,330.089 "
+   id="polyline44" />
+<polyline
+   points="391.719,205.302 391.719,304.958 "
+   id="polyline45" />
+<polyline
+   points="389.979,205.302 389.979,304.237 "
+   id="polyline46" />
+<polyline
+   points="604.752,205.302 604.752,287.582 "
+   id="polyline47" />
+<polyline
+   points="364.127,330.089 603.758,330.089 "
+   id="polyline48" />
+<polyline
+   points="579.645,331.829 579.645,376.574 "
+   id="polyline49" />
+<polyline
+   points="738.985,501.858 631.101,501.858 "
+   id="polyline50" />
+<polyline
+   points="168.992,501.858 168.992,205.302 "
+   id="polyline51" />
+<polyline
+   points="738.985,205.302 738.985,501.858 "
+   id="polyline52" />
+<polyline
+   points="738.985,205.302 168.992,205.302 "
+   id="polyline53" />
+<polyline
+   points="603.167,205.302 603.167,287.582 "
+   id="polyline54" />
+<polyline
+   points="364.127,459.901 364.127,457.415 "
+   id="polyline55" />
+<polyline
+   points="300.49,457.186 298.75,457.186 "
+   id="polyline56" />
+<polyline
+   points="300.49,477.321 298.75,477.321 "
+   id="polyline57" />
+<polyline
+   points="365.867,465.317 365.867,493.157 "
+   id="polyline58" />
+<polyline
+   points="364.127,503.598 300.49,503.598 "
+   id="polyline59" />
+<polyline
+   points="364.127,501.858 364.127,331.581 "
+   id="polyline60" />
+<polyline
+   points="300.49,501.858 364.127,501.858 "
+   id="polyline61" />
+<polyline
+   points="300.49,456.368 300.49,501.858 "
+   id="polyline62" />
+</g>
+<g
+   clip-path="url(#clipId1)"
+   fill="none"
+   stroke="#000000"
+   stroke-width="0.5"
+   id="g78"
+   transform="matrix(1.5796847,0,0,1.6711342,-200.45637,-217.34464)">
+<polyline
+   points="347.263,499.834 357.106,499.834 "
+   id="polyline63" />
+<path
+   d="m 347.263,499.834 a 0.49716,0.49716 0 0 0 -0.498,0.497"
+   id="path63" />
+<path
+   d="m 347.263,499.212 a 1.11861,1.11861 0 0 0 -1.119,1.119"
+   id="path64" />
+<polyline
+   points="347.263,499.212 357.106,499.212 "
+   id="polyline64" />
+<polyline
+   points="346.765,501.609 346.765,500.331 "
+   id="polyline65" />
+<polyline
+   points="347.014,501.858 347.014,501.609 "
+   id="polyline66" />
+<polyline
+   points="346.144,501.609 346.144,500.331 "
+   id="polyline67" />
+<polyline
+   points="345.895,501.858 345.895,501.609 "
+   id="polyline68" />
+<polyline
+   points="345.895,501.609 347.014,501.609 "
+   id="polyline69" />
+<polyline
+   points="345.895,501.858 347.014,501.858 "
+   id="polyline70" />
+<polyline
+   points="361.183,499.834 351.34,499.834 "
+   id="polyline71" />
+<path
+   d="m 361.68,500.331 a 0.49716,0.49716 0 0 0 -0.497,-0.497"
+   id="path71" />
+<path
+   d="m 362.302,500.331 a 1.11861,1.11861 0 0 0 -1.119,-1.119"
+   id="path72" />
+<polyline
+   points="361.183,499.212 351.34,499.212 "
+   id="polyline72" />
+<polyline
+   points="361.68,501.609 361.68,500.331 "
+   id="polyline73" />
+<polyline
+   points="361.432,501.858 361.432,501.609 "
+   id="polyline74" />
+<polyline
+   points="362.302,501.609 362.302,500.331 "
+   id="polyline75" />
+<polyline
+   points="362.55,501.858 362.55,501.609 "
+   id="polyline76" />
+<polyline
+   points="362.55,501.609 361.432,501.609 "
+   id="polyline77" />
+<polyline
+   points="362.55,501.858 361.432,501.858 "
+   id="polyline78" />
+</g>
+<g
+   clip-path="url(#clipId1)"
+   fill="none"
+   stroke="#000000"
+   stroke-width="0.35"
+   id="g80"
+   transform="matrix(1.5796847,0,0,1.6711342,-200.45637,-217.34464)">
+<polyline
+   points="349.212,406.403 349.212,408.143 "
+   id="polyline79" />
+<polyline
+   points="327.834,406.403 327.834,408.143 "
+   id="polyline80" />
+</g>
+<g
+   clip-path="url(#clipId1)"
+   fill="none"
+   stroke="#000000"
+   stroke-width="0.5"
+   id="g124"
+   transform="matrix(1.5796847,0,0,1.6711342,-200.45637,-217.34464)">
+<polyline
+   points="170.732,207.042 737.245,207.042 "
+   id="polyline81" />
+<polyline
+   points="737.245,207.042 737.245,500.118 "
+   id="polyline82" />
+<polyline
+   points="737.245,500.118 581.385,500.118 "
+   id="polyline83" />
+<polyline
+   points="581.385,500.118 581.385,328.336 "
+   id="polyline84" />
+<polyline
+   points="581.385,328.336 362.668,328.72 "
+   id="polyline85" />
+<polyline
+   points="362.668,328.72 362.398,500.118 "
+   id="polyline86" />
+<polyline
+   points="362.398,500.118 170.732,500.118 "
+   id="polyline87" />
+<polyline
+   points="170.732,500.118 170.732,207.042 "
+   id="polyline88" />
+<polyline
+   points="744.702,199.585 164,199.585 "
+   id="polyline89" />
+<polyline
+   points="164,507.575 369.844,507.575 "
+   id="polyline90" />
+<polyline
+   points="369.844,507.575 370.113,336.165 "
+   id="polyline91" />
+<polyline
+   points="370.113,336.165 573.928,335.806 "
+   id="polyline92" />
+<polyline
+   points="573.928,335.806 573.928,507.575 "
+   id="polyline93" />
+<polyline
+   points="573.928,507.575 744.702,507.575 "
+   id="polyline94" />
+<polyline
+   points="744.702,507.575 744.702,199.585 "
+   id="polyline95" />
+<polyline
+   points="170.732,500.118 170.732,207.042 "
+   id="polyline96" />
+<polyline
+   points="170.732,207.042 170.732,207.042 "
+   id="polyline97" />
+<polyline
+   points="170.732,500.118 170.732,500.118 "
+   id="polyline98" />
+<polyline
+   points="170.732,207.042 737.245,207.042 "
+   id="polyline99" />
+<polyline
+   points="737.245,207.042 737.245,207.042 "
+   id="polyline100" />
+<polyline
+   points="737.245,207.042 737.245,500.118 "
+   id="polyline101" />
+<polyline
+   points="737.245,500.118 737.245,500.118 "
+   id="polyline102" />
+<polyline
+   points="737.245,500.118 581.385,500.118 "
+   id="polyline103" />
+<polyline
+   points="581.385,500.118 581.385,500.118 "
+   id="polyline104" />
+<polyline
+   points="581.385,500.118 581.385,328.336 "
+   id="polyline105" />
+<polyline
+   points="581.385,328.336 581.385,328.336 "
+   id="polyline106" />
+<polyline
+   points="581.385,328.336 362.668,328.72 "
+   id="polyline107" />
+<polyline
+   points="362.668,328.72 362.668,328.72 "
+   id="polyline108" />
+<polyline
+   points="362.668,328.72 362.398,500.118 "
+   id="polyline109" />
+<polyline
+   points="362.398,500.118 362.398,500.118 "
+   id="polyline110" />
+<polyline
+   points="362.398,500.118 170.732,500.118 "
+   id="polyline111" />
+<polyline
+   points="164,507.575 369.844,507.575 "
+   id="polyline112" />
+<polyline
+   points="369.844,507.575 369.844,507.575 "
+   id="polyline113" />
+<polyline
+   points="369.844,507.575 370.113,336.165 "
+   id="polyline114" />
+<polyline
+   points="370.113,336.165 370.113,336.165 "
+   id="polyline115" />
+<polyline
+   points="370.113,336.165 573.928,335.806 "
+   id="polyline116" />
+<polyline
+   points="573.928,335.806 573.928,335.806 "
+   id="polyline117" />
+<polyline
+   points="573.928,335.806 573.928,507.575 "
+   id="polyline118" />
+<polyline
+   points="573.928,507.575 573.928,507.575 "
+   id="polyline119" />
+<polyline
+   points="573.928,507.575 744.702,507.575 "
+   id="polyline120" />
+<polyline
+   points="744.702,507.575 744.702,507.575 "
+   id="polyline121" />
+<polyline
+   points="744.702,507.575 744.702,199.585 "
+   id="polyline122" />
+<polyline
+   points="744.702,199.585 744.702,199.585 "
+   id="polyline123" />
+<polyline
+   points="744.702,199.585 164,199.585 "
+   id="polyline124" />
+</g>
+<g
+   clip-path="url(#clipId2)"
+   fill="none"
+   stroke="rgb(0,0,0)"
+   stroke-width="0.1"
+   id="g125" />
+<g
+   id="layer1" /><g
+   id="layer2" /><g
+   id="layer3" /><g
+   id="layer4"><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="136.79117"
+     y="368.08325"
+     id="text125"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan125"
+       x="136.79117"
+       y="368.08325"
+       style="stroke-width:1.62476">GARAGE</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="298.78885"
+     y="222.13928"
+     id="text126"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan126"
+       x="298.78885"
+       y="222.13928"
+       style="stroke-width:1.62476">BEDROOM</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="558.56909"
+     y="225.0582"
+     id="text127"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan127"
+       x="558.56909"
+       y="225.0582"
+       style="stroke-width:1.62476">OFFICE</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="840.24084"
+     y="182.73445"
+     id="text128"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan128"
+       x="840.24084"
+       y="182.73445"
+       style="stroke-width:1.62476">LOUNGE</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="850.45697"
+     y="317.0029"
+     id="text129"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan129"
+       x="850.45697"
+       y="317.0029"
+       style="stroke-width:1.62476">DINING</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="878.18622"
+     y="439.59576"
+     id="text130"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan130"
+       x="878.18622"
+       y="439.59576"
+       style="stroke-width:1.62476">KITCHEN</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="825.64648"
+     y="556.35089"
+     id="text131"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan131"
+       x="825.64648"
+       y="556.35089"
+       style="stroke-width:1.62476">ENTERTAINMENT</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="489.9754"
+     y="492.13559"
+     id="text132"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan132"
+       x="489.9754"
+       y="492.13559"
+       style="stroke-width:1.62476">COURTYARD</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="182.08781"
+     y="635.37677"
+     id="text133"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan133"
+       x="182.08781"
+       y="635.37677"
+       style="stroke-width:1.62476">GAS _BOTTLES</tspan></text><text
+     xml:space="preserve"
+     style="writing-mode:lr-tb;direction:ltr;fill:#000000"
+     x="86.231583"
+     y="459.90176"
+     id="text134"><tspan
+       id="tspan134"
+       x="86.231583"
+       y="459.90176" /></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="282.73508"
+     y="382.67761"
+     id="text135"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan135"
+       x="282.73508"
+       y="382.67761"
+       style="stroke-width:1.62476">DRESSING</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="295.87"
+     y="518.40546"
+     id="text136"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan136"
+       x="295.87"
+       y="518.40546"
+       style="stroke-width:1.62476">ENSUITE</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="650.13531"
+     y="101.49232"
+     id="text137"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan137"
+       x="650.13531"
+       y="101.49232"
+       style="stroke-width:1.62476">VERANDAY_NORTH</tspan></text><text
+     xml:space="preserve"
+     style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+     x="98.143051"
+     y="107.38414"
+     id="text138"
+     transform="scale(0.97225357,1.0285383)"><tspan
+       id="tspan138"
+       x="98.143051"
+       y="107.38414"
+       style="stroke-width:1.62476">GARAGE_DOOR</tspan></text></g><text
+   xml:space="preserve"
+   style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+   x="-432.68317"
+   y="1037.9435"
+   id="text1"
+   transform="matrix(-0.0037513,-1.0285306,0.97224634,-0.00396847,0,0)"><tspan
+     id="tspan1"
+     x="-432.68317"
+     y="1037.9435"
+     style="stroke-width:1.62476">VERANDAY EAST</tspan></text><text
+   xml:space="preserve"
+   style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+   x="786.94427"
+   y="636.99847"
+   id="text2"
+   transform="scale(0.97225357,1.0285383)"><tspan
+     id="tspan2"
+     x="786.94427"
+     y="636.99847"
+     style="stroke-width:1.62476">VERANDAY SOUTH</tspan></text><text
+   xml:space="preserve"
+   style="font-size:19.4972px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:1.62476"
+   x="10.522655"
+   y="535.32416"
+   id="text3"
+   transform="scale(0.97225357,1.0285383)"><tspan
+     id="tspan3"
+     x="10.522655"
+     y="535.32416"
+     style="stroke-width:1.62476">BINS</tspan></text></svg>
